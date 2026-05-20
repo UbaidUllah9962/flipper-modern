@@ -35,7 +35,7 @@
     "react-dom": "^0.0.0-experimental-14c2be8da-20220304",
     "react-element-to-jsx-string": "^14.3.4",
     "react-is": "^18.2.0",
-    "react-markdown": "^6.0.3",
+    "react-markdown": "^10.1.0",
     "react-player": "^2.11.0",
     "react-redux": "^7.2.6",
     "react-test-renderer": "^0.0.0-experimental-2bf7c02f0-20220314",
